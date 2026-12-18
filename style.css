@@ -1,0 +1,1070 @@
+
+/* ===== BASIC PAGE SETTINGS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+
+    font-family: 'Quicksand', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffe6f0,
+        #f4e6ff,
+        #fff0e6
+    );
+}
+
+/* ===== MAIN BIRTHDAY CARD ===== */
+
+.birthday-card {
+    width: 100%;
+    max-width: 650px;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    padding: 55px 35px;
+
+    text-align: center;
+
+    border-radius: 35px;
+
+    border: 2px solid white;
+
+    box-shadow: 0 15px 45px rgba(190, 130, 170, 0.2);
+
+    animation: appear 1s ease;
+}
+
+/* ===== TOP DECORATION ===== */
+
+.top-decoration {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* ===== SMALL HEADING ===== */
+
+.small-heading {
+    color: #c27a9e;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+/* ===== MAIN TITLE ===== */
+
+h1 {
+    color: #a65d85;
+
+    font-size: 42px;
+
+    line-height: 1.4;
+
+    font-weight: 700;
+}
+
+h1 span {
+    display: block;
+
+    color: #e58ab2;
+
+    font-family: 'Pacifico', cursive;
+
+    font-size: 50px;
+}
+
+/* ===== BIRTHDAY CAKE ===== */
+
+.birthday-image {
+    font-size: 85px;
+
+    margin: 25px 0;
+
+    animation: float 3s ease-in-out infinite;
+}
+
+/* ===== SECOND HEADING ===== */
+
+h2 {
+    color: #b76b94;
+
+    font-size: 25px;
+
+    margin-bottom: 18px;
+}
+
+/* ===== MESSAGE ===== */
+
+.message {
+    color: #806878;
+
+    font-size: 16px;
+
+    line-height: 1.9;
+
+    max-width: 450px;
+
+    margin: 0 auto;
+}
+
+/* ===== HEART DIVIDER ===== */
+
+.divider {
+    color: #e58ab2;
+
+    font-size: 25px;
+
+    margin: 25px 0;
+}
+
+/* ===== LOVE MESSAGE ===== */
+
+.love-message {
+    color: #a36d88;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+/* ===== SURPRISE BUTTON ===== */
+
+.surprise-button {
+    background: linear-gradient(
+        135deg,
+        #f5a5c5,
+        #c9a5e8
+    );
+
+    color: white;
+
+    border: none;
+
+    padding: 16px 35px;
+
+    border-radius: 50px;
+
+    font-family: 'Quicksand', sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(200, 130, 180, 0.25);
+
+    transition: 0.3s;
+}
+
+.surprise-button:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(200, 130, 180, 0.35);
+}
+
+/* ===== FOOTER ===== */
+
+.footer-text {
+    color: #b28ba3;
+
+    font-size: 13px;
+
+    margin-top: 30px;
+}
+
+/* ===== ANIMATIONS ===== */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+@media (max-width: 500px) {
+
+    .birthday-card {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h1 span {
+        font-size: 40px;
+    }
+
+    .birthday-image {
+        font-size: 70px;
+    }
+
+    .message {
+        font-size: 14px;
+    }
+
+    .surprise-button {
+        padding: 14px 25px;
+    }
+}
+
+/* ===== FLOATING HEARTS ===== */
+
+
+/* AUTOMATIC FLOATING HEARTS */
+
+.floating-heart {
+    position: fixed;
+
+    bottom: -60px;
+
+    left: 50%;
+
+    z-index: 9999;
+
+    pointer-events: none;
+
+    animation-name: heartFloat;
+
+    animation-timing-function: linear;
+
+    animation-fill-mode: forwards;
+}
+
+@keyframes heartFloat {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* ===== SURPRISE MESSAGE ===== */
+
+.surprise-message {
+    margin-top: 30px;
+
+    padding: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #f5edff
+    );
+
+    border: 2px dashed #e8a5c6;
+
+    border-radius: 25px;
+
+    animation: appear 0.8s ease;
+}
+
+.surprise-message[hidden] {
+    display: none;
+}
+
+.gift-icon {
+    font-size: 65px;
+
+    margin-bottom: 15px;
+}
+
+.surprise-message p {
+    color: #806878;
+
+    font-size: 15px;
+
+    line-height: 2;
+
+    white-space: pre-line;
+}
+
+.surprise-hearts {
+    font-size: 28px;
+
+    margin-top: 20px;
+}
+
+/* ===== CONFETTI ===== */
+
+.confetti-piece {
+    position: fixed;
+
+    top: -20px;
+
+    width: 10px;
+
+    height: 15px;
+
+    z-index: 100;
+
+    pointer-events: none;
+
+    animation: confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* ===== ACCESSIBILITY ===== */
+
+@media (prefers-reduced-motion: reduce) {
+    .floating-heart,
+    .confetti-piece {
+        animation: none;
+    }
+
+    .birthday-card,
+    .birthday-image {
+        animation: none;
+    }
+}
+
+/* PHOTO GALLERY */
+.gallery-section {
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 30px;
+}
+
+.gallery-section h2 {
+    color: #d63384;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.gallery-section > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.photo-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    width: 220px;
+    box-shadow: 0 5px 20px rgba(214, 51, 132, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.photo-card:hover {
+    transform: translateY(-10px) rotate(2deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.photo-card p {
+    color: #d63384;
+    font-weight: bold;
+    margin: 12px 0 5px;
+}
+
+/* ROMANTIC LOVE LETTER */
+.love-letter {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.love-letter h2 {
+    color: #d63384;
+    margin-bottom: 25px;
+}
+
+.letter-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    background: #fff8fc;
+    border: 2px solid #ffd6e7;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(214, 51, 132, 0.12);
+    line-height: 1.8;
+}
+
+.letter-card h3 {
+    color: #d63384;
+    margin-bottom: 18px;
+}
+
+.letter-card p {
+    color: #76546a;
+    margin-bottom: 18px;
+}
+
+/* LOVE STORY TIMELINE */
+.timeline-section {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.timeline-section h2 {
+    color: #d63384;
+    margin-bottom: 10px;
+}
+
+.timeline-section > p {
+    color: #876579;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.timeline-card {
+    background: #fff8fc;
+    border-left: 5px solid #ff8fab;
+    border-radius: 15px;
+    padding: 22px;
+    text-align: left;
+    box-shadow: 0 5px 18px rgba(214, 51, 132, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.timeline-card:hover {
+    transform: translateX(8px);
+}
+
+.timeline-heart {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.timeline-card h3 {
+    color: #d63384;
+    margin-bottom: 8px;
+}
+
+.timeline-card p {
+    color: #76546a;
+    line-height: 1.6;
+}
+
+/* BIRTHDAY CELEBRATION */
+.celebration-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.celebration-section h2 {
+    color: #d63384;
+    margin-bottom: 15px;
+}
+
+.celebration-section p {
+    color: #76546a;
+    line-height: 1.8;
+    max-width: 500px;
+    margin: 0 auto 20px;
+}
+
+.birthday-cake {
+    font-size: 75px;
+    margin: 20px;
+    animation: cakeBounce 2s infinite ease-in-out;
+}
+
+@keyframes cakeBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.celebrate-button {
+    background: linear-gradient(135deg, #ff8fab, #cdb4db);
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.2);
+}
+
+.celebrate-button:hover {
+    transform: scale(1.06);
+}
+
+#celebrationMessage {
+    color: #d63384;
+    margin-top: 25px;
+    animation: cakeBounce 1.5s infinite ease-in-out;
+}
+
+/* CONFETTI CELEBRATION */
+.confetti-piece {
+    position: fixed;
+    top: -20px;
+    width: 10px;
+    height: 16px;
+    z-index: 100000;
+    pointer-events: none;
+    animation: confettiFall 4s linear forwards;
+}
+
+@keyframes confettiFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* OPEN WHEN LETTERS */
+.open-when-section {
+    text-align: center;
+    padding: 50px 20px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 900px;
+}
+
+.open-when-section h2 {
+    color: #d63384;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.open-when-section > p {
+    color: #775566;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.letter-container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.when-letter {
+    background: #fff7fb;
+    border: 2px solid #ffc6dc;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.when-letter:hover {
+    transform: translateY(-4px);
+}
+
+.when-letter summary {
+    color: #d63384;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.when-letter summary::-webkit-details-marker {
+    display: none;
+}
+
+.when-letter p {
+    color: #664455;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-top: 18px;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+/* FINAL SECRET SURPRISE */
+.final-surprise-section {
+    text-align: center;
+    padding: 60px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.final-surprise-section h2 {
+    color: #d63384;
+    font-size: 30px;
+}
+
+.final-surprise-section > p {
+    color: #775566;
+    font-size: 17px;
+    margin: 15px 0 25px;
+}
+
+.gift-box {
+    font-size: 110px;
+    cursor: pointer;
+    display: inline-block;
+    animation: giftBounce 2s infinite;
+    margin: 20px;
+}
+
+@keyframes giftBounce {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+}
+
+.gift-button {
+    display: block;
+    margin: 20px auto;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff8fab, #d63384);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(214, 51, 132, 0.25);
+}
+
+.gift-button:hover {
+    transform: scale(1.05);
+}
+
+.gift-message {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #fff0f6;
+    border: 2px solid #ffc6dc;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(214, 51, 132, 0.15);
+    line-height: 1.8;
+}
+
+.gift-message h3 {
+    color: #d63384;
+}
+
+.gift-message p {
+    color: #664455;
+    font-size: 17px;
+}
+
+
+/* INTERACTIVE CAKE CUTTING */
+.cake-cut-section {
+    text-align: center;
+    padding: 50px 20px;
+    margin: 30px auto;
+    max-width: 850px;
+}
+
+.cake-cut-section h2 {
+    color: #d63384;
+    font-size: 30px;
+}
+
+.cake-cut-section p {
+    color: #775566;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.cake-stage {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 280px;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 240, 246, 0.75);
+    border: 2px solid #ffc6dc;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(214, 51, 132, 0.12);
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+}
+
+.cake-whole {
+    font-size: 145px;
+    cursor: crosshair;
+    transition: transform 0.3s ease;
+    z-index: 2;
+}
+
+.cake-halves {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 110px;
+}
+
+.cake-halves span:first-child {
+    transform: rotate(-15deg) translateX(-5px);
+}
+
+.cake-halves span:last-child {
+    transform: rotate(15deg) translateX(5px);
+}
+
+.cut-line {
+    position: absolute;
+    height: 5px;
+    width: 0;
+    background: #ff4d94;
+    border-radius: 10px;
+    box-shadow: 0 0 12px #ff4d94;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.cake-cut-message {
+    font-weight: bold;
+    color: #d63384 !important;
+}
+
+/* FUNNY AND FLIRTY LOVE QUIZ */
+.love-quiz-section {
+    text-align: center;
+    padding: 50px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.love-quiz-section h2 {
+    color: #d63384;
+    font-size: 30px;
+}
+
+.love-quiz-section > p {
+    color: #775566;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.quiz-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    background: #fff7fb;
+    border: 2px solid #ffc6dc;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(214, 51, 132, 0.13);
+}
+
+.quiz-card h3 {
+    color: #d63384;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.quiz-option,
+#nextQuizButton,
+#restartQuizButton {
+    padding: 14px 18px;
+    border: 2px solid #ffc6dc;
+    border-radius: 18px;
+    background: white;
+    color: #b83275;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.quiz-option:hover,
+#nextQuizButton:hover,
+#restartQuizButton:hover {
+    background: #ffe0ed;
+    transform: scale(1.03);
+}
+
+.quiz-option:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+#quizReaction {
+    color: #d63384;
+    font-weight: bold;
+    line-height: 1.6;
+    min-height: 45px;
+}
+
+#nextQuizButton,
+#restartQuizButton {
+    background: linear-gradient(135deg, #ff8fab, #d63384);
+    color: white;
+    border: none;
+    margin-top: 15px;
+}
+
+#quizResult {
+    margin-top: 25px;
+    padding: 20px;
+    background: #ffeaf3;
+    border-radius: 18px;
+    line-height: 1.8;
+}
+
+#quizResult h3 {
+    color: #d63384;
+}
+
+/* DO YOU LOVE ME SECTION */
+.love-question-section {
+    text-align: center;
+    padding: 45px 20px;
+    margin: 40px auto;
+}
+
+.love-button-area {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    height: 130px;
+    margin: 25px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    border-radius: 25px;
+    background: rgba(255, 220, 235, 0.35);
+}
+
+.love-button-area button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #ff8fab;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(255, 100, 150, 0.2);
+}
+
+#noLoveButton {
+    background: #b8a1c9;
+    position: absolute;
+    left: 58%;
+    top: 38%;
+}
+
+#loveAnswerMessage {
+    color: #e84383;
+    margin-top: 20px;
+    animation: lovePop 0.6s ease;
+}
+
+@keyframes lovePop {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* WELCOME PAGE */
+.welcome-page {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+.welcome-heart {
+    font-size: 75px;
+    animation: welcomePulse 2s infinite;
+    margin-bottom: 15px;
+}
+
+.welcome-page h1 {
+    color: #d85b91;
+    font-size: clamp(32px, 6vw, 52px);
+    margin: 10px 0;
+}
+
+.welcome-page h2 {
+    color: #a66b9c;
+    font-size: 27px;
+}
+
+.welcome-page p {
+    max-width: 550px;
+    color: #805b79;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+#startJourneyButton {
+    margin-top: 25px;
+    padding: 16px 30px;
+    border: none;
+    border-radius: 35px;
+    background: linear-gradient(135deg, #ff8fab, #cdb4db);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(220, 100, 160, 0.3);
+    transition: transform 0.3s;
+}
+
+#startJourneyButton:hover {
+    transform: scale(1.08);
+}
+
+.welcome-footer {
+    margin-top: 40px;
+    font-style: italic;
+}
+
+@keyframes welcomePulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+/* LOVE JOURNEY PAGE NAVIGATION */
+.memories-page {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    padding: 50px 20px;
+    box-sizing: border-box;
+}
+
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 45px auto 20px;
+}
+
+.journey-button {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff8fab, #cdb4db);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(220, 100, 160, 0.2);
+    transition: transform 0.3s;
+}
+
+.journey-button:hover {
+    transform: scale(1.07);
+}
